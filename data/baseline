@@ -43,7 +43,6 @@ Unused library usr/lib/devfsadm/linkmod/SUNW_sgen_link.so
 Unused library usr/lib/devfsadm/linkmod/SUNW_smp_link.so
 Unused library usr/lib/devfsadm/linkmod/SUNW_tape_link.so
 Unused library usr/lib/devfsadm/linkmod/SUNW_usb_link.so
-Unused library usr/lib/devfsadm/linkmod/SUNW_xen_link.so
 Unused library usr/lib/devfsadm/linkmod/SUNW_zfs_link.so
 Unused library usr/lib/fs/autofs/libshare_autofs.so.1
 Unused library usr/lib/fs/hsfs/fstyp.so.1
@@ -70,7 +69,6 @@ Unused library usr/lib/mdb/kvm/amd64/krtld.so
 Unused library usr/lib/mdb/kvm/amd64/lofs.so
 Unused library usr/lib/mdb/kvm/amd64/logindmux.so
 Unused library usr/lib/mdb/kvm/amd64/mac.so
-Unused library usr/lib/mdb/kvm/amd64/mdb_kb.so
 Unused library usr/lib/mdb/kvm/amd64/mdb_ks.so
 Unused library usr/lib/mdb/kvm/amd64/mpt.so
 Unused library usr/lib/mdb/kvm/amd64/mpt_sas.so

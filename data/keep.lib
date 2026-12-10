@@ -271,7 +271,6 @@
 /usr/lib/devfsadm/linkmod/SUNW_smp_link.so
 /usr/lib/devfsadm/linkmod/SUNW_tape_link.so
 /usr/lib/devfsadm/linkmod/SUNW_usb_link.so
-/usr/lib/devfsadm/linkmod/SUNW_xen_link.so
 /usr/lib/devfsadm/linkmod/SUNW_zfs_link.so
 /usr/lib/fm/libtopo.so
 /usr/lib/fm/libtopo.so.1
