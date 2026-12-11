@@ -57,7 +57,6 @@
 /usr/lib/mdb/kvm/amd64/lofs.so
 /usr/lib/mdb/kvm/amd64/logindmux.so
 /usr/lib/mdb/kvm/amd64/mac.so
-/usr/lib/mdb/kvm/amd64/mdb_kb.so
 /usr/lib/mdb/kvm/amd64/mdb_ks.so
 /usr/lib/mdb/kvm/amd64/mpt.so
 /usr/lib/mdb/kvm/amd64/mpt_sas.so
