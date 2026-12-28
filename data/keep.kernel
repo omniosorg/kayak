@@ -163,6 +163,7 @@
 /kernel/drv/amd64/pseudo
 /kernel/drv/amd64/ptc
 /kernel/drv/amd64/ptsl
+/kernel/drv/amd64/pvscsi
 /kernel/drv/amd64/qlc
 /kernel/drv/amd64/qlge
 /kernel/drv/amd64/qlt
